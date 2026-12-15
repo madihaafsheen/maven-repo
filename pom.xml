@@ -6,6 +6,7 @@
   <groupId>paypal</groupId>
   <artifactId>webapp</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <packaging>war</packaging>
 
   <name>webapp</name>
   <!-- FIXME change it to the project's website -->
@@ -98,5 +99,11 @@
         </plugin>
       </plugins>
     </pluginManagement>
+	<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-war-plugin</artifactId>
+    <version>3.4.0</version>
+</plugin>
+</plugins>
   </build>
 </project>
